@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HARRY CORPARATION — gaming community, updates, downloads and support.">
+  <title>HARRY CORPARATION | Gaming Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Harry Corporation home">
+      <span class="brand-mark">HC</span>
+      <span>HARRY <b>CORPARATION</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#tools">Gaming Tools</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#community">Community</a>
+      <a href="#updates">Updates</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-button" href="#contact">Join Community <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT LEVEL STARTS HERE</div>
+        <h1>PLAY BIG.<br><span>STAY AHEAD.</span></h1>
+        <p class="hero-text">Welcome to HARRY CORPARATION — your hub for gaming news, community updates, guides and downloads.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#features">Explore Website <span>→</span></a>
+          <a class="button button-ghost" href="#about">Discover More</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><i>H</i><i>C</i><i>G</i></div>
+          <span><strong>GAMERS</strong><small>ONE COMMUNITY</small></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract blue gaming artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-grid"></div>
+        <div class="core-card">
+          <div class="core-top"><span>HC / 001</span><span class="core-status">● ONLINE</span></div>
+          <div class="core-logo">H<span>C</span></div>
+          <div class="core-title">HARRY<br><b>CORPARATION</b></div>
+          <div class="core-line"></div>
+          <div class="core-bottom"><span>GAMING HUB</span><span>EST. 2026</span></div>
+        </div>
+        <div class="float-tag tag-top">✦ NEXT GEN COMMUNITY</div>
+        <div class="float-tag tag-bottom"><span class="equalizer">▂ ▅ ▃ ▆ ▄</span> LEVEL UP TOGETHER</div>
+      </div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="stats section-wrap" aria-label="Community highlights">
+      <div><strong>01</strong><span>GAMING COMMUNITY</span></div>
+      <div><strong>24/7</strong><span>UPDATES & NEWS</span></div>
+      <div><strong>100%</strong><span>PLAYER FOCUSED</span></div>
+      <div><strong>HC</strong><span>OUR IDENTITY</span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="features">
+      <div class="section-heading">
+        <div><div class="eyebrow">WHAT YOU'LL FIND HERE</div><h2>BUILT FOR <span>GAMERS.</span></h2></div>
+        <p>Everything in one place. Explore the sections and find what you need.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">◈</div><span class="card-number">01 / COMMUNITY</span>
+          <h3>Connect</h3><p>Meet other players, share ideas and be part of the HARRY CORPARATION community.</p><a href="#contact">Join the community <b>↗</b></a>
+        </article>
+        <article class="feature-card featured">
+          <div class="feature-icon">⌁</div><span class="card-number">02 / RESOURCES</span>
+          <h3>Downloads</h3><p>Find official tools, game resources and helpful files shared by the team.</p><a href="#downloads">Browse resources <b>↗</b></a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">✧</div><span class="card-number">03 / NEWS</span>
+          <h3>Latest Updates</h3><p>Stay informed with announcements, new features and community news.</p><a href="#updates">Read updates <b>↗</b></a>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="tools-section section-wrap" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">USEFUL PLAYER RESOURCES</div><h2>GAMING <span>TOOLS.</span></h2></div><p>Simple, safe utilities and setup helpers for your gaming sessions.</p></div>
+      <div class="tools-grid">
+        <article class="tool-card"><div class="tool-icon">⌖</div><span class="card-number">TOOL / 01</span><h3>Sensitivity Notes</h3><p>Save a note of the settings you want to test in your game.</p>
+          <label for="gameName">Game name</label><input id="gameName" type="text" placeholder="e.g. Free Fire">
+          <label for="sensitivity">Sensitivity value</label><input id="sensitivity" type="number" min="0" max="200" placeholder="Enter a value">
+          <button class="tool-button" id="saveSensitivity" type="button">Save setting <span>→</span></button><p class="tool-result" id="sensitivityResult" aria-live="polite">Your saved note will appear here.</p>
+        </article>
+        <article class="tool-card"><div class="tool-icon">▣</div><span class="card-number">TOOL / 02</span><h3>Session Checklist</h3><p>A quick checklist before starting a gaming session.</p>
+          <label class="check-row"><input type="checkbox"> Check game updates</label><label class="check-row"><input type="checkbox"> Close unused apps</label><label class="check-row"><input type="checkbox"> Check internet connection</label><label class="check-row"><input type="checkbox"> Take regular breaks</label><p class="tool-result">Your checklist stays on this page while it is open.</p>
+        </article>
+        <article class="tool-card"><div class="tool-icon">⌁</div><span class="card-number">TOOL / 03</span><h3>Setup Guides</h3><p>Beginner-friendly guides for graphics, controls and PC settings.</p><a class="tool-button" href="#downloads">Explore resources <span>→</span></a><p class="tool-result">Guides can be added to the Downloads section.</p></article>
+      </div>
+    </section>
+    <section class="community-section" id="community"><div class="section-wrap community-inner">
+      <div><div class="eyebrow">PLAY TOGETHER</div><h2>YOUR PEOPLE.<br><span>YOUR COMMUNITY.</span></h2><p>Join the HARRY CORPARATION community space, follow updates and share your gaming interests.</p></div>
+      <div class="community-panel"><div class="community-panel-top"><span>HC / COMMUNITY HUB</span><span class="panel-dot">● OPEN</span></div>
+        <div class="community-option"><span class="community-option-icon">◉</span><div><b>Discord Community</b><small>Chat and community events</small></div><span class="soon">ADD LINK</span></div>
+        <div class="community-option"><span class="community-option-icon">▶</span><div><b>YouTube Channel</b><small>Videos and announcements</small></div><span class="soon">ADD LINK</span></div>
+        <div class="community-option"><span class="community-option-icon">✉</span><div><b>Contact the Team</b><small>Questions and suggestions</small></div><span class="soon">ADD LINK</span></div>
+      </div>
+    </div></section>
+\n    <section class="download-section" id="downloads">
+      <div class="section-wrap download-inner">
+        <div><div class="eyebrow">RESOURCE CENTER</div><h2>THE RIGHT TOOLS.<br><span>THE RIGHT PLACE.</span></h2>
+          <p>Download links will appear here when you add your own trusted files. Always check files before opening them.</p>
+        </div>
+        <div class="download-panel">
+          <div class="panel-top"><span>HC / DOWNLOAD CENTER</span><span class="panel-dot">● READY</span></div>
+          <div class="download-row"><span class="file-icon">▤</span><div><b>Community Resources</b><small>Guides & useful files</small></div><span class="soon">COMING SOON</span></div>
+          <div class="download-row"><span class="file-icon">▧</span><div><b>Setup Guides</b><small>Helpful walkthroughs</small></div><span class="soon">COMING SOON</span></div>
+          <a class="button button-primary full-button" href="#contact">Request a resource <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="updates">
+      <div class="section-heading"><div><div class="eyebrow">FRESH FROM THE TEAM</div><h2>RECENT <span>UPDATES.</span></h2></div><p>Replace these sample cards with your real announcements.</p></div>
+      <div class="updates-grid">
+        <article class="update-card"><div class="update-meta"><span>ANNOUNCEMENT</span><span>01</span></div><h3>Welcome to our new website</h3><p>HARRY CORPARATION is building a home for gamers to connect and discover useful resources.</p><span class="update-date">DECEMBER 2026</span></article>
+        <article class="update-card"><div class="update-meta"><span>COMMUNITY</span><span>02</span></div><h3>Community features are coming</h3><p>More ways to connect, share updates and get support will be added soon.</p><span class="update-date">COMING SOON</span></article>
+        <article class="update-card"><div class="update-meta"><span>RESOURCES</span><span>03</span></div><h3>Resource center</h3><p>We are preparing a collection of useful guides and trusted downloads.</p><span class="update-date">COMING SOON</span></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-inner"><div class="about-symbol">HC</div><div><div class="eyebrow">WHO WE ARE</div><h2>MORE THAN A GAME.<br><span>IT'S A COMMUNITY.</span></h2><p>HARRY CORPARATION is a gaming-focused community project. Our goal is to bring players together and make helpful gaming information easy to find.</p></div></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="eyebrow">LET'S CONNECT</div><h2>READY TO <span>JOIN US?</span></h2><p>Add your Discord, YouTube or WhatsApp invite link to the buttons below.</p>
+      <div class="social-links"><a href="#" class="social-link" data-placeholder>Discord ↗</a><a href="#" class="social-link" data-placeholder>YouTube ↗</a><a href="#" class="social-link" data-placeholder>WhatsApp ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">HC</span><span>HARRY <b>CORPARATION</b></span></a><span>© 2026 HARRY CORPARATION. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
